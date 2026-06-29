@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="1009b620-4635-4b33-bc3f-383f92b57343" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/2/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/2/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/src/main/java/com/calculator/demo/DemoApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/2/src/main/java/com/calculator/demo/DemoApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/src/main/java/com/spring/demo/DemoApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/2/src/main/java/com/spring/demo/DemoApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/src/main/java/com/spring/demo/calculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/2/src/main/java/com/spring/demo/calculator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/src/main/java/com/spring/demo/tracker.java" beforeDir="false" afterPath="$PROJECT_DIR$/2/src/main/java/com/spring/demo/tracker.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/2/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/src/test/java/com/calculator/demo/DemoApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/2/src/test/java/com/calculator/demo/DemoApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2/src/test/java/com/spring/demo/DemoApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/2/src/test/java/com/spring/demo/DemoApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DB/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/DB/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DB/src/main/java/com/DB/demo/Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/DB/src/main/java/com/DB/demo/Controller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DB/src/main/java/com/DB/demo/Entites/Tracker.java" beforeDir="false" afterPath="$PROJECT_DIR$/DB/src/main/java/com/DB/demo/Entites/Tracker.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DB/src/main/java/com/DB/demo/service.java" beforeDir="false" afterPath="$PROJECT_DIR$/DB/src/main/java/com/DB/demo/service.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DB/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/DB/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/.gitattributes" beforeDir="false" afterPath="$PROJECT_DIR$/student/.gitattributes" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/student/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/student/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/student/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/student/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/src/main/java/com/student/student/StudentApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/student/src/main/java/com/student/student/StudentApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/student/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student/src/test/java/com/student/student/StudentApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/student/src/test/java/com/student/student/StudentApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="3Fo9RaSQdrsIM2Q8gLzxAoi8rQ4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "Rebasing main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/SpringBoot"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1009b620-4635-4b33-bc3f-383f92b57343" name="Changes" comment="" />
+      <created>1782730547525</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782730547525</updated>
+    </task>
+    <servers />
+  </component>
+</project>
